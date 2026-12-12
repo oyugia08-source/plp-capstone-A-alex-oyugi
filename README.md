@@ -65,3 +65,13 @@ https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 ## Live Dashboard
 
 [View the E-Commerce Growth Analytics Dashboard](https://oyugia08-source.github.io/plp-capstone-A-alex-oyugi/)
+
+## Project Presentation Video
+
+The video below provides a walkthrough of the E-Commerce Growth Analytics Capstone Project, covering the data cleaning process, exploratory data analysis, SQL queries, key performance indicators, business insights, recommendations and dashboard.
+
+**Watch the Project Presentation:** 
+
+[Click here to watch the Capstone Project Presentation](https://drive.google.com/file/d/1EfzCEsOs19MKCN2CeCmDoa7yvsnUcRl2/view?usp=sharing)
+
+
