@@ -62,3 +62,6 @@ represent profit because product costs are unavailable.
 Install dependencies using `pip install -r requirements.txt`.
 The original dataset is available from Kaggle:
 https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+## Live Dashboard
+
+[View the E-Commerce Growth Analytics Dashboard](https://oyugia08-source.github.io/plp-capstone-A-alex-oyugi/)
